@@ -1,0 +1,5 @@
+Web portfolio ini dibuat menggunakan HTML sebagai struktur dasar untuk setiap halaman, CSS inline, JavaScript dan CSS eksternal (styles.css) untuk mengatur tampilan seperti warna pastel peach & yellow, font Nunito, rounded corners, dan efek shadow pada card.
+Bootstrap 5 digunakan untuk layout responsif melalui grid system (container, row, col), navbar dengan offcanvas mobile, card, progress bar, dan modal.
+JavaScript (script.js) menangani tiga fitur utama: validasi form kontak (cek nama, email, dan pesan sebelum submit), serta lightbox gallery menggunakan Bootstrap Modal.
+Hero section pada halaman Home menampilkan foto profil, nama, tagline, dan tombol navigasi dengan background gradient pastel sebagai kesan pertama yang menarik.
+Modal digunakan di halaman Projects untuk menampilkan detail proyek, dan di Gallery sebagai lightbox saat foto diklik.
