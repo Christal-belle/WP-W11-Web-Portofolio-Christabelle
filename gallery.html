@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gallery - Belle 📸</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvasMenu"
+    style="background: var(--cream); border-left: 2px dashed var(--peach-light);">
+    <div class="offcanvas-header" style="border-bottom: 2px dashed var(--peach-light);">
+      <h5 class="offcanvas-title" style="color: var(--peach); font-weight: 800;">Belle</h5>
+      <button type="button" class="btn-close" data-bs-dismiss="offcanvas"></button>
+    </div>
+    <div class="offcanvas-body">
+      <ul class="navbar-nav gap-1 mt-2">
+        <li class="nav-item"><a class="nav-link" href="index.html">🏠 Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">🌸 About</a></li>
+        <li class="nav-item"><a class="nav-link" href="skills.html">💻 Skills</a></li>
+        <li class="nav-item"><a class="nav-link" href="project.html">🗂️ Projects</a></li>
+        <li class="nav-item"><a class="nav-link active" href="gallery.html">📸 Gallery</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">💌 Contact</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <nav class="navbar navbar-expand-lg fixed-top" id="main-nav">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">Belle</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasMenu"
+        style="border: 2px solid var(--peach-light); border-radius: 12px;">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse justify-content-end">
+        <ul class="navbar-nav gap-1">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="skills.html">Skills</a></li>
+          <li class="nav-item"><a class="nav-link" href="project.html">Projects</a></li>
+          <li class="nav-item"><a class="nav-link active" href="gallery.html">Gallery</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <section class="page-header">
+    <div class="container">
+      <p class="label-kecil">📸 Galeri</p>
+      <h1>Gallery ✨</h1>
+      <p style="color:var(--text-muted); font-size:0.88rem; margin-top:6px;">Foto-foto kegiatan kampus dan momen seru lainnya 🌸</p>
+    </div>
+  </section>
+
+  <section class="section-white">
+    <div class="container">
+      <div class="row g-3">
+
+        <div class="col-6 col-md-4">
+          <div class="gallery-item" data-caption="Kerja figma smpe malam, termaboks-maboks">
+            <img src="images/figma.jpeg" alt="hehe"
+              onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+            <div class="gallery-placeholder" style="display:none;">🎨</div>
+          </div>
+          <p style="font-size:0.75rem; color:var(--text-muted); margin-top:6px; text-align:center; font-weight:700;">Pulang Malam</p>
+        </div>
+
+        <div class="col-6 col-md-4">
+          <div class="gallery-item" data-caption="Tim Media jaya-jaya-jaya!!">
+            <img src="images/nplc1.jpeg" alt="hehe"
+              onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+            <div class="gallery-placeholder" style="display:none;">🎨</div>
+          </div>
+          <p style="font-size:0.75rem; color:var(--text-muted); margin-top:6px; text-align:center; font-weight:700;">NPLC</p>
+        </div>
+
+        <div class="col-6 col-md-4">
+          <div class="gallery-item" data-caption="Alngoding">
+            <img src="images/alcoding.jpeg" alt="hehe"
+              onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+            <div class="gallery-placeholder" style="display:none;">🎨</div>
+          </div>
+          <p style="font-size:0.75rem; color:var(--text-muted); margin-top:6px; text-align:center; font-weight:700;">Al Coding</p>
+        </div>
+
+        <div class="col-6 col-md-4">
+          <div class="gallery-item" data-caption="Kopibara">
+            <img src="images/yadayada.jpeg" alt="hehe"
+              onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+            <div class="gallery-placeholder" style="display:none;">🎨</div>
+          </div>
+          <p style="font-size:0.75rem; color:var(--text-muted); margin-top:6px; text-align:center; font-weight:700;">Kopibara</p>
+        </div>
+
+        <div class="col-6 col-md-4">
+          <div class="gallery-item" data-caption="ISU">
+            <img src="images/isu.jpeg" alt="hehe"
+              onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+            <div class="gallery-placeholder" style="display:none;">🎨</div>
+          </div>
+          <p style="font-size:0.75rem; color:var(--text-muted); margin-top:6px; text-align:center; font-weight:700;">ISU rapat yeyy finallyy!!</p>
+        </div>
+
+        <div class="col-6 col-md-4">
+          <div class="gallery-item" data-caption="Mentoring">
+            <img src="images/mentoring1.jpeg" alt="hehe"
+              onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+            <div class="gallery-placeholder" style="display:none;">🎨</div>
+          </div>
+          <p style="font-size:0.75rem; color:var(--text-muted); margin-top:6px; text-align:center; font-weight:700;">Mentoring</p>
+        </div>
+
+       <div class="col-6 col-md-4">
+          <div class="gallery-item" data-caption="Pren">
+            <img src="images/pren6.jpeg" alt="hehe"
+              onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+            <div class="gallery-placeholder" style="display:none;">🎨</div>
+          </div>
+          <p style="font-size:0.75rem; color:var(--text-muted); margin-top:6px; text-align:center; font-weight:700;">Pren</p>
+        </div>
+
+      <div class="col-6 col-md-4">
+          <div class="gallery-item" data-caption="Pren">
+            <img src="images/pren5.jpeg" alt="hehe"
+              onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+            <div class="gallery-placeholder" style="display:none;">🎨</div>
+          </div>
+          <p style="font-size:0.75rem; color:var(--text-muted); margin-top:6px; text-align:center; font-weight:700;">Pren</p>
+        </div>
+
+      <div class="col-6 col-md-4">
+          <div class="gallery-item" data-caption="Pren">
+            <img src="images/pren1.jpeg" alt="hehe"
+              onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+            <div class="gallery-placeholder" style="display:none;">🎨</div>
+          </div>
+          <p style="font-size:0.75rem; color:var(--text-muted); margin-top:6px; text-align:center; font-weight:700;">Pren</p>
+        </div>
+
+        <div class="col-6 col-md-4">
+          <div class="gallery-item" data-caption="Pren">
+            <img src="images/pren4.jpeg" alt="hehe"
+              onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+            <div class="gallery-placeholder" style="display:none;">🎨</div>
+          </div>
+          <p style="font-size:0.75rem; color:var(--text-muted); margin-top:6px; text-align:center; font-weight:700;">Pren</p>
+        </div>
+
+          <div class="col-6 col-md-4">
+          <div class="gallery-item" data-caption="Pren">
+            <img src="images/pren3.jpeg" alt="hehe"
+              onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+            <div class="gallery-placeholder" style="display:none;">🎨</div>
+          </div>
+          <p style="font-size:0.75rem; color:var(--text-muted); margin-top:6px; text-align:center; font-weight:700;">Pren</p>
+        </div>
+
+          <div class="col-6 col-md-4">
+          <div class="gallery-item" data-caption="Pren">
+            <img src="images/pren2.jpeg" alt="hehe"
+              onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+            <div class="gallery-placeholder" style="display:none;">🎨</div>
+          </div>
+          <p style="font-size:0.75rem; color:var(--text-muted); margin-top:6px; text-align:center; font-weight:700;">Pren</p>
+        </div>
+
+          <div class="col-6 col-md-4">
+          <div class="gallery-item" data-caption="Pren">
+            <img src="images/pren7.jpeg" alt="hehe"
+              onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+            <div class="gallery-placeholder" style="display:none;">🎨</div>
+          </div>
+          <p style="font-size:0.75rem; color:var(--text-muted); margin-top:6px; text-align:center; font-weight:700;">Pren</p>
+        </div>
+
+        <div class="col-6 col-md-4">
+          <div class="gallery-item" data-caption="Mentoring">
+            <img src="images/mentoring2.jpeg" alt="hehe"
+              onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+            <div class="gallery-placeholder" style="display:none;">🎨</div>
+          </div>
+          <p style="font-size:0.75rem; color:var(--text-muted); margin-top:6px; text-align:center; font-weight:700;">Mentoring</p>
+        </div>
+
+        <div class="col-6 col-md-4">
+          <div class="gallery-item" data-caption="Mentoring">
+            <img src="images/mentoring3.jpeg" alt="hehe"
+              onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+            <div class="gallery-placeholder" style="display:none;">🎨</div>
+          </div>
+          <p style="font-size:0.75rem; color:var(--text-muted); margin-top:6px; text-align:center; font-weight:700;">Mentoring</p>
+        </div>
+
+        <div class="col-6 col-md-4">
+          <div class="gallery-item" data-caption="Woman Tech Maker">
+            <img src="images/wtm.jpeg" alt="hehe"
+              onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+            <div class="gallery-placeholder" style="display:none;">🎨</div>
+          </div>
+          <p style="font-size:0.75rem; color:var(--text-muted); margin-top:6px; text-align:center; font-weight:700;">WTM</p>
+        </div>
+
+        <div class="col-6 col-md-4">
+          <div class="gallery-item" data-caption="Woman Tech Maker">
+            <img src="images/wtm1.jpeg" alt="hehe"
+              onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+            <div class="gallery-placeholder" style="display:none;">🎨</div>
+          </div>
+          <p style="font-size:0.75rem; color:var(--text-muted); margin-top:6px; text-align:center; font-weight:700;">WTM</p>
+        </div>
+
+         <div class="col-6 col-md-4">
+          <div class="gallery-item" data-caption="Sanset cakep">
+            <img src="images/sunset.jpeg" alt="hehe"
+              onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+            <div class="gallery-placeholder" style="display:none;">🎨</div>
+          </div>
+          <p style="font-size:0.75rem; color:var(--text-muted); margin-top:6px; text-align:center; font-weight:700;">Sunset</p>
+        </div>
+
+        
+
+      </div>
+    </div>
+  </section>
+
+  <!-- lightbox modal -->
+  <div class="modal fade" id="galleryModal" tabindex="-1">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title" id="modalCaption">Foto</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body p-0">
+          <img id="modalImg" src="" alt=""
+            style="width:100%; max-height:70vh; object-fit:contain; display:block; background:var(--peach-pale);">
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <div class="container">
+      <div class="footer-nama">Belle ✿</div>
+      <div class="footer-link">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="skills.html">Skills</a>
+        <a href="project.html">Projects</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <p class="footer-copy">© 2026 Christabelle Marjorie Halim</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
